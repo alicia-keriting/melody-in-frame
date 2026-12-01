@@ -1,0 +1,46 @@
+{
+  "address": "0x3329f7611442510b45ac989c2aff07e6ab2233fe",
+  "hash": "0xa32e67c18a2be647fe7e5200faa4441c7e2f6756963776e25acc8c2e44e63caa",
+  "notes": [
+    {
+      "name": "G4",
+      "midi": 67,
+      "beats": 0.5
+    },
+    {
+      "name": "D5",
+      "midi": 74,
+      "beats": 0.5
+    },
+    {
+      "name": "G4",
+      "midi": 67,
+      "beats": 0.5
+    },
+    {
+      "name": "G4",
+      "midi": 67,
+      "beats": 0.5
+    },
+    {
+      "name": "G5",
+      "midi": 79,
+      "beats": 0.5
+    },
+    {
+      "name": "G4",
+      "midi": 67,
+      "beats": 0.5
+    },
+    {
+      "name": "C4",
+      "midi": 60,
+      "beats": 0.5
+    },
+    {
+      "name": "D4",
+      "midi": 62,
+      "beats": 0.5
+    }
+  ]
+}
